@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cool Company - Формы заказа</title>
+       <link rel="stylesheet" href="reset.css"/>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="logo"> 
+            </div>
+            <div class="hero-content">
+                <div class="hero-text animate__animated animate__fadeInLeftBig">
+                    <h1 class="hero-tittle">
+                        С помощью нас <br>
+                        вы сможете создать то, о чем <br>
+                        <span class="hero-span">желаете!</span>
+                    </h1>
+                    <p class="hero-description">
+                        Наши возможности + опыт позволяет Вам достичь <br>
+                        огромного успеха. Мы верим в вас! И знаем это на <br>
+                        все 100%. Вас не остановить!
+                    </p>
+                    <button class="cta-button" id="demoButton">Узнать больше...</button>
+                </div>
+                <div class="hero-image">
+                    <img src="header-img.png" alt="tel" class="animate__animated animate__flipInX">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="forma product-form">
+        <div class="container">
+            <h2 class="forma-tittle">Форма заказа продукта или услуги</h2>
+            <form class="form" id="productForm">
+                <div class="form-group">
+                    <input type="text" id="productName" name="productName" placeholder="Название продукта/услуги">
+                    <span class="error-message" id="productNameError"></span>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="productEmail" name="productEmail" placeholder="Ваш Email">
+                    <span class="error-message" id="productEmailError"></span>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="productPhone" name="productPhone" placeholder="Телефон">
+                    <span class="error-message" id="productPhoneError"></span>
+                </div>
+                <div class="form-group">
+                    <select id="productType" name="productType">
+                        <option value="">Выберите тип услуги</option>
+                        <option value="consultation">Консультация</option>
+                        <option value="development">Разработка</option>
+                        <option value="design">Дизайн</option>
+                        <option value="support">Поддержка</option>
+                    </select>
+                    <span class="error-message" id="productTypeError"></span>
+                </div>
+                <div class="form-group">
+                    <textarea id="productDescription" name="productDescription" placeholder="Описание требований" rows="4"></textarea>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="productAgree" name="productAgree">
+                        <span>Я согласен с условиями обработки данных</span>
+                    </label>
+                    <span class="error-message" id="productAgreeError"></span>
+                </div>
+                <button type="submit" class="send product-send">Заказать продукт</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="forma callback-form">
+        <div class="container">
+            <h2 class="forma-tittle">Форма заказа обратного звонка</h2>
+            <form class="form" id="callbackForm">
+<div class="form-group">
+                    <input type="text" name="name" placeholder="Имя*" 
+                           required minlength="2" maxlength="50"
+                           pattern="^[А-Яа-яЁёA-Za-z\s-]+$" 
+                           title="Пожалуйста, введите ваше имя (буквы, пробел, дефис)">
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="E-mail*" 
+                           required
+                           title="Введите корректный email адрес">
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Телефон*" 
+                           required pattern="\+7\s?[\(]?[0-9]{3}[\)]?\s?\d{3}[-]?\d{2}[-]?\d{2}"
+                           title="Введите телефон в формате +7 (999) 999-99-99">
+                </div>
+                <div class="form-group">
+                    <input type="text" name="topic" placeholder="Какая тема Вас интересует?*" 
+                           required minlength="5" maxlength="100"
+                           title="Введите тему вопроса (от 5 до 100 символов)">
+                </div>
+                <button type="submit" class="send callback-send">Отправить вопрос!</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="feature">
+        <div class="class">
+            <h2 class="features-tittle">Что Вам необходимо?</h2>
+            <div class="grid">
+                <div class="grid-item">
+                    <div class="img">
+                        <img src="f3.png" alt="first">
+                    </div>
+                    <h3 class="grid-block">Первый блок</h3>
+                    <p class="grid-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+                <div class="grid-item">
+                    <div class="img">
+                        <img src="f4.png" alt="second">
+                    </div>
+                    <h3 class="grid-block">Второй блок</h3>
+                    <p class="grid-text">Lorem ipsum dolor sit amet consectetur adipisicing elit?</p>
+                </div>
+                <div class="grid-item">
+                    <div class="img">
+                        <img src="f5.png" alt="third">
+                    </div>
+                    <h3 class="grid-block">Третий блок</h3>
+                    <p class="grid-text">Lorem ipsum dolor sit amet consectetur adipisicing elit!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Данные формы</h2>
+            <div id="modalData"></div>
+        </div>
+    </div>
+
+    <section class="fut-content">
+        <div class="fut">
+            <h3 class="footer">ⒸВсе на этом сайте защищено</h3>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
